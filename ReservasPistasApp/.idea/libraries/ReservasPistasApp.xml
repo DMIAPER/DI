@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="ReservasPistasApp">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/dist/ReservasPistasApp.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

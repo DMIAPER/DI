@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayuda - Pantalla Inicial</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Estilos para la cabecera */
+        .header {
+            position: relative;
+            text-align: center;
+            overflow: hidden; /* Evita que la imagen se desborde */
+        }
+
+        .header img {
+            width: 100%; /* La imagen ocupa el 100% del ancho del contenedor */
+            height: auto; /* La altura se ajusta automáticamente */
+            display: block; /* Elimina espacios no deseados debajo de la imagen */
+        }
+
+        .header h1 {
+            position: absolute;
+            top: 50%; /* Centra verticalmente */
+            left: 50%; /* Centra horizontalmente */
+            transform: translate(-50%, -50%); /* Ajusta el centrado */
+            color: white;
+            font-size: 2.5rem; /* Tamaño del texto */
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Sombra para mejorar la legibilidad */
+            margin: 0;
+        }
+
+        /* Estilos para el contenido */
+        .container {
+            background-color: #fff;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            margin: 20px;
+        }
+
+        h1 {
+            color: #B71C1C;
+        }
+
+        h2 {
+            color: #B71C1C;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        .section {
+            margin-bottom: 20px;
+        }
+
+        .section img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Cabecera con imagen escalable -->
+    <div class="header">
+        <img src="img/00_titulo.png" alt="Cabecera Pantalla Inicial">
+    </div>
+
+    <!-- Contenido principal -->
+    <div class="container">
+        <h1>Ayuda - Pantalla Principal</h1>
+        <div class="section">
+            <h2>Bienvenida</h2>
+            <p>
+                La pantalla inicial de la aplicación es el punto de partida para interactuar con el sistema de reservas de pistas de pádel. Aquí encontrará una interfaz amigable con opciones claras para comenzar.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>Barra de Menú</h2>
+            <p>
+                En la parte superior de la pantalla, encontrará una barra de menú con las siguientes opciones:
+            </p>
+            <ul>
+                <li><strong>Inicio:</strong> Se mostrará la pantalla principal de la aplicación.</li>
+                <li><strong>Reserva Pistas:</strong> Se mostrará la pantalla que le permitirá abrir el formulario para realizar la reserva.</li>
+                <li><strong>Condiciones de Uso:</strong> En esta pantalla encontrará las normas de uso de las pistas de pádel.</li>
+                <li><strong>Salir:</strong> Abrirá una ventana preguntando si desea finalizar la aplicación de reservas.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Pantalla Principal</h2>
+            <p>
+                Es la pantalla principal de la aplicación, contiene un mensaje de bienvenida y unos botones de interacción:
+            </p>
+            <ul>
+                <li><strong>Reservar Pistas:</strong> Mostrará la pantalla que le permitirá abrir el formulario de reserva.</li>
+                <li><strong>Condiciones de Uso:</strong> Muestra las condiciones de uso de las pistas de pádel.</li>
+                <li><strong>Cerrar Aplicación:</strong> Abre una ventana que preguntará si desea cerrar la aplicación. Si confirma, se cerrará la aplicación.</li>
+            </ul>
+            <p>
+                A continuación, puede ver una imagen de la ventana principal de la aplicación.
+            </p>
+            <img src="img/01_pantalla_inicio.png" alt="Pantalla Inicial">
+        </div>
+
+        <div class="section">
+            <h2>Pantalla Reservas</h2>
+            <p>
+                En esta pantalla encontrará un mensaje con las instrucciones para realizar la reserva y dos botones:
+            </p>
+            <ul>
+                <li><strong>Reservar Pista:</strong> Este botón abrirá el formulario para realizar la reserva.</li>
+                <li><strong>Volver:</strong> Este botón le permitirá volver a la pantalla principal de la aplicación.</li>
+            </ul>
+            <p>
+                A continuación, puede ver cómo es la pantalla de reservas y dónde se encuentran los botones.
+            </p>
+            <img src="img/02_pantalla_reservas.png" alt="Pantalla Reservas">
+        </div>
+        
+        <div class="section">
+            <h2>Pantalla Condiciones de Uso</h2>
+            <p>
+                Por último, en esta pantalla encontrará las condiciones de uso de las pistas de pádel y un botón que le permitirá volver a la pantalla principal de la aplicación.
+            </p>
+            <p>
+                A continuación, puede ver la ventana de condiciones de uso:
+            </p>
+            <img src="img/03_pantalla_condiciones_de_uso.png" alt="Pantalla Condiciones de Uso">
+        </div>
+        
+        <div class="section">
+            <h2>Cerrar Aplicación</h2>
+            <p>
+                Cuando pulse el botón "X" que se encuentra en la barra de menú o cuando pulse el botón "Cerrar" que se encuentra en la pantalla principal, se mostrará un mensaje solicitando confirmación para finalizar la aplicación.
+            </p>
+            <img src="img/04_finalizar_pregunta.png" alt="Mensaje de cierre de aplicación">
+            <p>
+                Si usted pulsa el botón "Cancelar", permanecerá en la aplicación. En cambio, si usted pulsa el botón "Salir", se cerrará la aplicación y se mostrará un mensaje:
+            </p>
+            <img src="img/05_hasta_pronto.png" alt="Mensaje de finalización">
+        </div>
+    </div>
+</body>
+</html>

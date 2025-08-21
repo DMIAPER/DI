@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayuda - Reserva de Pistas</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Estilos para la cabecera */
+        .header {
+            position: relative;
+            text-align: center;
+            overflow: hidden; /* Evita que la imagen se desborde */
+        }
+
+        .header img {
+            width: 100%; /* La imagen ocupa el 100% del ancho del contenedor */
+            height: auto; /* La altura se ajusta automáticamente */
+            display: block; /* Elimina espacios no deseados debajo de la imagen */
+        }
+
+        .header h1 {
+            position: absolute;
+            top: 50%; /* Centra verticalmente */
+            left: 50%; /* Centra horizontalmente */
+            transform: translate(-50%, -50%); /* Ajusta el centrado */
+            color: white;
+            font-size: 2.5rem; /* Tamaño del texto */
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Sombra para mejorar la legibilidad */
+            margin: 0;
+        }
+
+        /* Estilos para el contenido */
+        .container {
+            background-color: #fff;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            margin: 20px;
+        }
+
+        h1 {
+            color: #B71C1C;
+        }
+
+        h2 {
+            color: #B71C1C;
+        }
+
+        h3 {
+            color: #B71C1C;
+        }
+        p {
+            line-height: 1.6;
+        }
+
+        .section {
+            margin-bottom: 20px;
+        }
+
+        .section img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Cabecera con imagen escalable -->
+    <div class="header">
+        <img src="img/00_titulo.png" alt="Cabecera Pantalla de Reserva">
+        
+    </div>
+
+    <!-- Contenido principal -->
+    <div class="container">
+        <h1>Ayuda - Reserva de Pistas</h1>
+        <div class="section">
+            <h2>Formulario de Reserva</h2>
+            <p>
+                En esta pantalla, usted podrá realizar la reserva de una pista de pádel. El formulario está dividido en dos secciones principales: <strong>Datos Personales</strong> y <strong>Datos de la Reserva</strong>.
+            </p>
+            <p>
+                A continuación, se muestra la pantalla completa del formulario.
+            </p>
+            <img src="img/06_pantalla_reservas.png" alt="Pantalla Reservas">
+        </div>
+
+        <div class="section">
+            <h2>Datos Personales</h2>
+            <p>
+                En esta sección, se mostrará una advertencia sobre los campos que debe rellenar. Recuerde que debe proporcionar la siguiente información:
+            </p>
+            <ul>
+                <li><strong>Nombre:</strong> Introduzca su nombre completo. Solo se permiten letras y un espacio entre nombres.</li>
+                <li><strong>Apellidos:</strong> Introduzca sus apellidos. Solo se permiten letras y un espacio entre apellidos.</li>
+                <li><strong>Teléfono:</strong> Introduzca su número de teléfono. Asegúrese de incluir el prefijo internacional si es necesario. Solo se permiten números y debe tener exactamente 9 dígitos.</li>
+            </ul>
+            <p>
+                A continuación, se muestra una imagen de la sección de Datos Personales:
+            </p>
+            <img src="img/06_seccion_datos_personales.png" alt="Seccion Datos Personales">
+            
+            <h3>Error al introducir el nombre</h3>
+            <p>
+                Si introduce un formato de nombre incorrecto, se mostrará una advertencia indicando cómo debe rellenar el campo del nombre.
+            </p>
+            <img src="img/07_descripcion_nombre.png" alt="Error nombre">
+            <h3>Error al introducir los apellidos</h3>
+            <p>
+                Si introduce un formato de apellidos incorrecto, se mostrará una advertencia indicando cómo debe rellenar el campo de los apellidos.
+            </p>
+            <img src="img/08_descripcion_apellidos.png" alt="Error apellidos">
+            <h3>Seleccionar el prefijo telefónico</h3>
+            <p>
+                Para poder realizar una reserva, debe seleccionar un prefijo de la lista desplegable.
+            </p>
+            <img src="img/09_desplegable_prefijo.png" alt="Lista desplegable de prefijos">
+            <h3>Introducir número telefónico</h3>
+            <p>
+                Si no introduce un valor numérico en el campo, se mostrará un mensaje informando del error.
+            </p>
+            <img src="img/10_error_numerico_tel.png" alt="Error númerico en el campo telefónico">
+            <p>
+                Si, por algún motivo, introduce más números de los que tiene un número telefónico, se mostrará un mensaje de advertencia.
+            </p>
+            <img src="img/11_error_cantidad_tel.png" alt="Error de cantidad númerica en el campo telefónico">
+        </div>
+
+        <div class="section">
+            <h2>Datos de la Reserva</h2>
+            <p>
+                En esta sección, debe proporcionar los detalles de la reserva:
+            </p>
+            <img src="img/06_seccion_datos_reserva.png" alt="Datos de la Reserva">
+            <ul>
+                <li><strong>Fecha:</strong> Seleccione la fecha de la reserva utilizando el selector de fecha.</li>
+                <li><strong>Hora:</strong> Seleccione la hora de la reserva entre las opciones disponibles (17:00h, 18:30h, 20:00h, 21:30h).</li>
+                <li><strong>Tipo de Reserva:</strong> Seleccione entre "Clase", "Liga" o "Amistoso".</li>
+            </ul>
+            <p>
+                Si indica que va a jugar un partido amistoso, se habilitará el campo "Nivel de partido", en el que deberá indicar el nivel de experiencia de juego. En la siguiente imagen, podrá visualizar cómo debe rellenar este campo.
+            </p>
+            <img src="img/12_seleccion_nivel_experiencia.png" alt="Datos de la Reserva">
+            <p>
+                Como se puede observar en la imagen, existen 4 niveles:
+            </p>
+            <ul>
+                <li><strong>Iniciación:</strong> Este es el nivel más bajo, para jugadores que están iniciándose.</li>
+                <li><strong>Medio:</strong> Nivel para jugadores que ya tienen experiencia y tienen un dominio básico del juego.</li>
+                <li><strong>Medio-Alto:</strong> Jugadores que ya han participado en varios torneos amateurs y cuentan con varios años de juego.</li>
+                <li><strong>Alto:</strong> Nivel profesional, para jugadores que tienen un alto nivel de juego.</li>
+            </ul>
+            
+            <p>
+                Si desea que otros jugadores puedan unirse a su reserva, deberá marcar la casilla "Partido abierto". Cuando esta opción esté marcada, podrá indicar cuántos jugadores se pueden apuntar a su reserva. Recuerde que esto permitirá que otros jugadores consulten las pistas reservadas y se unan a su partida.
+            </p>
+            <p>
+                Puede seleccionar entre 1 y 3 jugadores, dependiendo de cuántos necesite para jugar.
+            </p>
+            <img src="img/13_seleccion_numero_jugadores.png" alt="Datos de la Reserva">
+        </div>
+
+        <div class="section">
+            <h2>Botón Volver</h2>
+            <p>
+                Cuando ya haya rellenado los datos, podrá realizar dos acciones:
+            </p>
+            <ul>
+                <li><strong>Volver:</strong> Regresa a la pantalla de reservas sin guardar los datos. Se le pedirá confirmación antes de salir.</li>
+                <li><strong>Reservar:</strong> Confirma la reserva y muestra un mensaje de éxito con los detalles de la reserva.</li>
+            </ul>
+            <p>
+                Usted podrá pulsar el botón de "Volver" cuando visualice esta pantalla por primera vez. Esto le permitirá volver a la pantalla inicial de la aplicación. Si ha rellenado los campos y no desea realizar la reserva, finalizará el proceso y volverá a la pantalla principal.
+            </p>
+            <p>
+                Se mostrará un mensaje antes de abandonar el formulario para confirmar el cierre del mismo.
+            </p>
+            <img src="img/14_mensaje_volver.png" alt="Mensaje pregunta volver">
+            <p>
+                Si pulsa el botón "Cancelar", permanecerá en el formulario. Si pulsa el botón "Salir", volverá a la ventana principal. A continuación, se muestra el mensaje de vuelta a la ventana principal.
+            </p>
+            <img src="img/15_mensaje_volver_principal.png" alt="Mensaje de vuelta a la ventana principal">
+        </div>
+
+        <div class="section">
+            <h2>Confirmación de Reserva</h2>
+            <p>
+                Una vez haya rellenado los campos con sus datos y los de la reserva de la pista, pulse el botón "Reservar", que se activará cuando todos los campos estén rellenos. Como se puede ver en la siguiente imagen, así sería un formulario relleno correctamente.
+            </p>
+            <img src="img/16_formulario_relleno.png" alt="Formulario relleno">
+            
+            <p>
+                La aplicación comprobará que todos los datos introducidos cumplan con los requisitos. Si todo está correcto, se realizará la reserva y se mostrará un mensaje con los datos que ha introducido.
+            </p>
+            
+            <p>
+                En caso de que algún campo no esté relleno correctamente, se mostrarán los mensajes de advertencia que se indicaron anteriormente. De lo contrario, se mostrará un mensaje con todos los datos de la reserva.
+            </p>
+
+            <img src="img/17_mensaje_datos.png" alt="Confirmación de Reserva">
+            
+            <p>
+                Como se puede observar en la imagen anterior, si usted confirma que los datos son correctos, se realizará la reserva. De lo contrario, podrá volver al formulario y modificar los datos. Al confirmar los datos, se mostrará un mensaje como el que se muestra a continuación y se volverá a la pantalla incial de la aplicación
+            </p>
+            
+            <img src="img/18_mensaje_confirmacion.png" alt="Mensaje de Confirmación">
+            
+        </div>
+    </div>
+</body>
+</html>

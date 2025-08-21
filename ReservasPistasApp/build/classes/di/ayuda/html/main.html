@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayuda - Pantalla Inicial</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Estilos para la cabecera */
+        .header {
+            position: relative;
+            text-align: center;
+            overflow: hidden; /* Evita que la imagen se desborde */
+        }
+
+        .header img {
+            width: 100%; /* La imagen ocupa el 100% del ancho del contenedor */
+            height: auto; /* La altura se ajusta automáticamente */
+            display: block; /* Elimina espacios no deseados debajo de la imagen */
+        }
+
+        .header h1 {
+            position: absolute;
+            top: 50%; /* Centra verticalmente */
+            left: 50%; /* Centra horizontalmente */
+            transform: translate(-50%, -50%); /* Ajusta el centrado */
+            color: white;
+            font-size: 2.5rem; /* Tamaño del texto */
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Sombra para mejorar la legibilidad */
+            margin: 0;
+        }
+
+        /* Estilos para el contenido */
+        .container {
+            background-color: #fff;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            margin: 20px;
+        }
+
+        h1 {
+            color: #B71C1C;
+        }
+
+        h2 {
+            color: #B71C1C;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        .section {
+            margin-bottom: 20px;
+        }
+
+        .section img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Cabecera con imagen escalable -->
+    <div class="header">
+        <img src="img/00_titulo.png" alt="Cabecera Pantalla Inicial">
+    </div>
+    <div class="container">
+        <h1>Bienvenido a la Ayuda de Reservas de Pistas de Pádel</h1>
+        <div class="section">
+            <p>
+                En las siguientes páginas, encontrará toda la información necesaria para utilizar de manera eficiente la aplicación de reservas de pistas de pádel. 
+                Nuestro objetivo es facilitarle el proceso de reserva, asegurando que no olvide ningún dato importante y que su experiencia sea lo más sencilla y agradable posible.
+            </p>
+            <div class="highlight">
+                <p>
+                    Si es la primera vez que utiliza esta aplicación, le recomendamos que comience por la <a href="principal.html">Pantalla Principal</a>, 
+                    donde se explica cómo navegar por la interfaz y acceder a las diferentes funcionalidades.
+                </p>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>¿Qué encontrará en esta sección de ayuda?</h2>
+            <p>
+                Esta sección está diseñada para guiarle paso a paso en el uso de la aplicación. A continuación, le indicamos los apartados disponibles:
+            </p>
+            <ul>
+                <li><strong><a href="principal.html">Pantalla Principal</a>:</strong> Aprenda a navegar por la interfaz inicial y a acceder a las diferentes opciones del menú.</li>
+                <li><strong><a href="reservas.html">Realizar una Reserva</a>:</strong> Descubra cómo reservar una pista de pádel de manera rápida y sencilla.</li>
+                <li><strong><a href="condiciones.html">Condiciones de Uso</a>:</strong> Consulte las normas y condiciones para el uso de las pistas.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Recomendaciones para un uso eficiente</h2>
+            <p>
+                Para aprovechar al máximo la aplicación, le sugerimos seguir estas recomendaciones:
+            </p>
+            <ul>
+                <li>Asegúrese de tener todos los datos necesarios antes de comenzar el proceso de reserva.</li>
+                <li>Revise las <a href="condiciones.html">Condiciones de Uso</a> para evitar inconvenientes.</li>
+                <li>Si tiene alguna duda, consulte esta sección de ayuda o póngase en contacto con nuestro soporte técnico.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>¿Necesita más ayuda?</h2>
+            <p>
+                Si después de consultar esta guía aún tiene preguntas o necesita asistencia, no dude en contactarnos a través de nuestro 
+                <a href="mailto:soporte@reservaspadel.com">correo de soporte</a> o llame al <strong>+34 123 456 789</strong>. Estaremos encantados de ayudarle.
+            </p>
+        </div>
+    </div>
+</body>
+</html>
